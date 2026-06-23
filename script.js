@@ -19,23 +19,23 @@ function valication(){
     var skills=document.querySelectorAll('input[name="skill"]:checked');
     var city=document.getElementById("city").value;
     if(fname==""){
-        document.getElementById("fnameerror").innerHTML="first name cannot we blank";
+        document.getElementById("fnameerror").innerHTML="first name cannot blank";
         return false;
     }
     if(lname==""){
-        document.getElementById("lnameerror").innerHTML="last name cannot we blank";
+        document.getElementById("lnameerror").innerHTML="last name cannot blank";
         return false;
     }
     if(gmail==""){
-        document.getElementById("emailerror").innerHTML="gmail cannot we blank";
+        document.getElementById("emailerror").innerHTML="gmail cannot blank";
         return false;
     }
     if(pass==""){
-        document.getElementById("passworderror").innerHTML="password cannot we blank";
+        document.getElementById("passworderror").innerHTML="password cannot blank";
         return false;
     }
     if(!gender){
-        document.getElementById("gendererror").innerHTML="gender cannot we blank";
+        document.getElementById("gendererror").innerHTML="gender cannot blank";
         return false;
     }
     if(skills.length==0){
@@ -43,7 +43,7 @@ function valication(){
         return false;
     }
     if(city==""){
-        document.getElementById("cityerror").innerHTML="city cannot we blank";
+        document.getElementById("cityerror").innerHTML="city cannot blank";
         return false;
     }
     return true;
